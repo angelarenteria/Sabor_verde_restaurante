@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Sabor Verde</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+```
+<!-- ENCABEZADO -->
+<header class="encabezado">
+
+    <div class="logo">
+        <span>🥗</span>
+        <h1>Sabor Verde</h1>
+    </div>
+
+    <nav class="menu-navegacion">
+        <a href="index.html">Inicio</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="menu.html">Menú</a>
+        <a href="contacto.html" class="activo">Contacto</a>
+    </nav>
+
+</header>
+
+<main>
+
+    <!-- PRESENTACIÓN -->
+    <section class="inicio">
+
+        <div class="contenido-inicio">
+
+            <p class="etiqueta">ESTAMOS PARA ATENDERTE</p>
+
+            <h2>¡Contáctanos!</h2>
+
+            <p>
+                ¿Tienes alguna duda sobre nuestros platillos?
+                ¿Quieres conocer más sobre Sabor Verde?
+                Nos encantará recibir tus comentarios.
+            </p>
+
+        </div>
+
+        <div class="imagen-inicio">
+            <span>💬🌿</span>
+            <p>Tu opinión es importante</p>
+        </div>
+
+    </section>
+
+    <!-- INFORMACIÓN DE CONTACTO -->
+    <section class="presentacion">
+
+        <h2>Información de contacto</h2>
+
+        <p>
+            Conoce nuestros medios de comunicación y
+            horarios de atención.
+        </p>
+
+        <div class="beneficios">
+
+            <div class="beneficio">
+                <span>📱</span>
+                <h3>Teléfono</h3>
+                <p>828 119 8764</p>
+            </div>
+
+            <div class="beneficio">
+                <span>📧</span>
+                <h3>Correo electrónico</h3>
+                <p>saborverdemx@gmail.com</p>
+            </div>
+
+            <div class="beneficio">
+                <span>🕒</span>
+                <h3>Horario</h3>
+                <p>Lunes a sábado</p>
+                <p>9:00 a.m. - 7:00 p.m.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FORMULARIO -->
+    <section class="formulario-seccion">
+
+        <h2>Envíanos un mensaje</h2>
+
+        <p>
+            Completa el siguiente formulario para compartir
+            tus dudas, comentarios o sugerencias.
+        </p>
+
+        <form id="formularioContacto">
+
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" name="nombre"
+                placeholder="Escribe tu nombre" required>
+
+            <label for="correo">Correo electrónico</label>
+            <input type="email" id="correo" name="correo"
+                placeholder="tucorreo@gmail.com" required>
+
+            <label for="asunto">Asunto</label>
+            <input type="text" id="asunto" name="asunto"
+                placeholder="Escribe el asunto" required>
+
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="5"
+                placeholder="Escribe tu mensaje..." required></textarea>
+
+            <button type="submit" class="boton">
+                Enviar mensaje
+            </button>
+
+            <p id="respuestaFormulario" aria-live="polite"></p>
+
+        </form>
+
+    </section>
+
+</main>
+
+<!-- PIE DE PÁGINA -->
+<footer class="pie-pagina">
+
+    <h3>Sabor Verde</h3>
+
+    <p>Comida saludable, buen sabor, mejores hábitos.</p>
+
+    <p>© 2026 Sabor Verde. Todos los derechos reservados.</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
